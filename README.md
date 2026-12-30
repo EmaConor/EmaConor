@@ -5,6 +5,8 @@
 ### Software Engineer  ✦  Medellín, Colombia
 
 [![Open to Work](https://img.shields.io/badge/-Open%20to%20Work-555?style=flat-square)]()
+[![Open to Learn](https://img.shields.io/badge/-Open%20to%20Learn-555?style=flat-square&color=959595)]()
+[![Open to Build](https://img.shields.io/badge/-Open%20to%20Build-555?style=flat-square)]()
 
 > *"Clean code, functional solutions, and a mind for logic"*
 
@@ -22,7 +24,7 @@ Full-stack developer focused on building clean, maintainable solutions. <br/>
 Building logical, functional solutions. Open to collaborating and learning. <br/>
 Passionate about code, music, and video games.
 
-⟡ Portfolio → **[emaconor.site](https://emaconor.site)**
+⟡ Portfolio → **[ImEma.dev](https://imema.dev)**
 
 ---
 
